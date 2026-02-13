@@ -1,0 +1,31 @@
+{
+  "exams": [
+    {
+      "id": "2024-1",
+      "title": "2024년 1회 필기",
+      "year": 2024,
+      "round": 1,
+      "durationMinutes": 150,
+      "questionCount": 100,
+      "file": "2024-1.json"
+    },
+    {
+      "id": "2024-2",
+      "title": "2024년 2회 필기",
+      "year": 2024,
+      "round": 2,
+      "durationMinutes": 150,
+      "questionCount": 100,
+      "file": "2024-2.json"
+    },
+    {
+      "id": "2024-3",
+      "title": "2024년 3회 필기",
+      "year": 2024,
+      "round": 3,
+      "durationMinutes": 150,
+      "questionCount": 100,
+      "file": "2024-3.json"
+    }
+  ]
+}
